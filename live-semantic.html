@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<meta charset="utf-8">
+	<title>CS50A Week 11 Live Semantic Example</title>
+	<style>
+    /* live semantic css demo */
+    main {
+      display: inline-block;
+      width: 50%;
+      margin-right: -4px;
+      vertical-align: top;
+      position: relative;
+      background-color:blue;
+      color:white;
+      padding: 0px 10px;
+      box-sizing: border-box;
+    }
+    aside {
+      display: inline-block;
+      width: 25%;
+      margin-right: -4px;
+      vertical-align: top;
+      background-color:yellow;
+      padding: 0px 10px;
+      box-sizing: border-box;
+    }
+    footer {
+      display: inline-block;
+      width: 25%;
+      margin-right: -4px;
+      vertical-align: top;
+      background-color:pink;
+      padding: 0px 10px;
+      box-sizing: border-box;
+    }
+    main h2 {
+      position:fixed;
+      top:0;
+      right:0;
+      background-color:yellow;
+    }
+    a {
+      color:red;
+      text-decoration:none;
+      padding:10px;
+    }
+    a:hover {
+      color:white;
+      background-color:purple;
+    }
+    a:active {
+      background-color:yellow;
+      color:black;
+    }
+    a:visited {
+      background-color:orange;
+      color:black;
+    }
+	</style>
+</head>
+
+<body>
+	<!-- semantic elements are typically children of the body -->
+  <header>
+    <h1>Site Name</h1>
+    <h2>Page Name</h2>
+  </header>
+
+  <nav>
+    <a href="#">Link 1</a>
+    <a href="#">Link 2</a>
+    <a href="#">Link 3</a>
+  </nav>
+
+  <main>
+    <h2>Main Content Title</h2>
+    <section>
+      <h3>Section 1 Title</h3>
+      <p>The main unique content for this page lives in main element in this example.</p>
+      <p>The main unique content for this page lives in main element in this example.</p>
+    </section>
+    <section>
+      <h3>This Section Introduces a Collection of Articles</h3>
+      <p>The main unique content for this page lives in main element in this example.</p>
+      <p>The main unique content for this page lives in main element in this example.</p>
+      <article>
+        <h4>Article 1</h4>
+        <p>The article content.</p>
+      </article>
+      <article>
+        <h4>Article 2</h4>
+        <p>The article content.</p>
+      </article>
+    </section>
+  </main>
+
+  <aside>
+    <h2>About the Page</h2>
+    <p>Info about the page</p>
+    <p>Info about the page</p>
+    <p>Info about the page</p>
+    <p>Info about the page</p>
+    <p>Info about the page</p>
+    <p>Info about the page</p>
+    <p>Info about the page</p>
+    <p>Info about the page</p>
+  </aside>
+
+  <footer>
+    <p>Fine print, site policies, secondary menu in another nav perhaps</p>
+    <nav>
+      <a href="#">Less Important Link 1</a>
+      <a href="#">Less Important Link 2</a>
+      <a href="#">Less Important Link 3</a>
+    </nav>
+    <!-- details element is uniquely interactive -->
+    <details>
+      <summary>I am shown always!</summary>
+      <h3>More stuff</h3>
+      <p>This is only shown when details is expanded by user click</p>
+    </details>
+  </footer>
+  
+</body>
+
+</html>

@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>HTML5 Semantic Element Example: Layout with Fixed Widths</title>
+        <style>
+            body {
+                margin:0;
+            }
+            main {
+                /* box-sizing makes it possible to use percentage for width 
+                   that include the padding and border as well as content */
+                box-sizing:border-box;
+                /* inline-block display lets us compose elements
+                   next to each other horizontally and control their width */
+                display:inline-block;
+                /* negative right margin removes the gap of 4px between
+                   inline-block */
+                margin-right:-4px;
+                vertical-align:top;
+                width:400px;
+                background-color:rgba(0,0,0,0.1);
+                padding:5px;
+                min-height:400px;
+            }
+            aside {
+                box-sizing:border-box;
+                width:150px;
+                background-color:rgba(0,0,0,0.15);
+                padding:5px;
+                display:inline-block;
+                vertical-align:top;
+                min-height:400px;
+            }
+            #container {
+                width:550px;
+                /* left and right margin set to auto
+                   causes browser to share available
+                   margin space equally on left + right */
+                margin-left:auto;
+                margin-right:auto;
+            }
+        </style>
+    </head>
+    <body>
+        <div id="container">
+            <!-- header element -->
+            <header>
+                <h1>Site Name</h1>
+                <span>My Logo Here</span>
+            </header>
+            <!-- main menu -->
+            <nav>
+                <!-- web devs like to use list to hold a collection list items with links -->
+                <ul>
+                    <li><a href="home.html">Home</a></li>
+                    <li><a href="page2.html">Page 2</a></li>
+                    <li><a href="page3.html">Page 3</a></li>
+                </ul>
+            </nav>
+            <!-- main content -->
+            <main>
+                <h2>My Article is This!</h2>
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. 
+                Mauris nec mattis lectus, a porttitor purus. Nam feugiat nisi mi, ac sagittis ligula tristique id. Curabitur viverra nibh at purus mattis, in sollicitudin felis sollicitudin. Nunc eu dictum risus. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. In hac habitasse platea dictumst. Donec congue enim eget leo placerat vulputate. Pellentesque in vulputate neque, a molestie quam. Sed dapibus urna a libero ullamcorper, ut pellentesque urna feugiat. Donec vel faucibus tellus. Duis augue odio, consequat eu risus nec, ultricies elementum tellus.</p>
+            
+            </main>
+            <!-- maybe I have a sidebar -->
+            <aside>
+                <h2>Author Bio</h2>
+                <p>About me... blah.</p>
+            </aside>
+            <!-- footer element -->
+            <footer>
+                <p>Policy info about my site - links to printing, emailing, contact us</p>
+                <!-- secondary or tertiary (3rd-level) link menu -->
+                <nav>
+                    <ul>
+                        <li><a href="policy.html">Privacy Policy</a></li>
+                        <li><a href="ada.html">ADA Accessibility Info</a></li>
+                    </ul>
+                </nav>
+            </footer>
+        </div>
+    </body>
+</html>

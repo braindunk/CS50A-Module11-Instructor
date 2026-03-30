@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <title>Fall 2024 Live Code</title>
+    <style>
+      p {
+        /* consolidated margin property allows us to set all 4 sides of margin at once */
+        margin: 20px; /* single value gets applied to all 4 sides */
+        margin: 10px 30px; /* two values apply to top/bottom then left/right */
+        margin: 5px 15px 25px; /* 3 values apply to top then left/right then bottom */
+        margin: 40px 50px 60px 70px; /* 4 values go top, right, bottom, then left */
+        /* we can also write out the four sides properties */
+        padding-left: 5px;
+        padding-right: 10px;
+        padding-top: 15px;
+        padding-bottom: 20px;
+      }
+      em {
+        padding-left: 5px;
+        padding-right: 10px;
+        padding-top: 15px;
+        padding-bottom: 20px;
+        margin:16px;
+        background-color: blue;
+      }
+      img {
+        background-color: red;
+        color: white;
+        padding-left: 5px;
+        padding-right: 10px;
+        padding-top: 15px;
+        padding-bottom: 20px;
+        margin: 30px;
+        display: block;
+      }
+    </style>
+  </head>
+  <body>
+    <p>
+      An example <em>paragraph with padding and margin.
+
+      An example paragraph with padding and margin.
+
+      An example paragraph</em> with padding and margin.
+
+      An example paragraph with padding and margin.
+    </p>
+    <!-- the box model properties ALWAYS work as expected with element displayed as block -->
+    <img src="cat.jpg" alt="a cat">
+  </body>
+</html>

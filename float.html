@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <title>HTML5 Semantic Examples: Float</title>
+        <style>
+            article {
+                /* box-size of border-box
+                   lets us use % for width
+                   as well as including padding
+                   and border within the % */
+                box-sizing:border-box;
+                width:65%;
+                background-color:yellow;
+                float:left;
+                min-height:300px;
+                padding:5px;
+            }
+            aside {
+                box-sizing:border-box;
+                width:35%;
+                background-color:orange;
+                float:left;
+                min-height:300px;
+                padding:5px;
+            }
+            footer {
+                clear:both;
+            }
+            body {
+                margin:0;
+            }
+            /* use containment to say find ul inside nav */
+            nav ul {
+               padding:0; 
+            }
+            /* use a class value to find any element w class */
+            .mynav>li {
+                display:inline-block;
+                position:relative;
+                margin-right:-4px;
+            }
+            
+            .mynav a {
+                text-decoration:none;
+                padding:5px;
+                background-color:black;
+                color:white;
+            }
+            .mynav a:hover {
+                background-color:red;
+            }
+            .mynav li ul {
+                display:none;
+                position:absolute;
+                top:28px;
+            }
+            .mynav>li:hover ul {
+                display:block;
+            }
+        </style>
+    </head>
+    <body>
+        <!-- html5 containers: header -->
+        <header>
+            <h1>Page Title</h1>
+            
+            <!-- nav for links -->
+            <nav>
+                <ul class="mynav">
+                    <li><a href="semantic.html">Home Link</a></li>
+                    <li><a href="blah.html">Section</a>
+                        <ul>
+                            <li><a href="#">Link 1</a></li>
+                            <li><a href="#">Link 2</a></li>
+                            <li><a href="#">Link 3</a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </nav>
+        </header>
+        
+        <!-- article -->
+        <article>
+            <h2>Article Title</h2>
+            <section>
+                <h3>Introduction</h3>
+                <p>Blah blah blah</p>
+                <ul>
+                    <li>item 1</li>
+                </ul>
+            </section>
+            <section>
+                <h3>Part 2: About Semantic HTML</h3>
+                <p>Blah blah blah</p>
+            </section>
+            <section>
+                <h3>Part 3: Conclusion</h3>
+                <p>Blah blah blah</p>
+            </section>
+        </article>
+        
+        <!-- aside -->
+        <aside>
+            This is my sidebar!
+        </aside>
+        
+        <!-- footer -->
+        <footer>
+            <details>
+                <summary>Peek here!</summary>
+                <p>The footer is waiting down here.</p>
+                <h6>More stuff</h6>
+            </details>
+        </footer>
+    </body>
+</html>

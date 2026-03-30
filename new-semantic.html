@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <title>HTML5 Semantic Elements Example</title>
+        <style>
+            .top-header {
+                margin: 0;
+                border: 1px solid rgba(0, 0, 0, 0.2);
+                padding: 10px;
+                background-color: rgba(255, 0, 0, 0.1);
+                color: rgba(255, 0, 255, 1);
+                font-size: 90%;
+            }
+            /* now we need layout in 2-columns */
+            .main-article {
+                box-sizing:border-box;
+                width: 70%;
+                margin: 0;
+                border: 1px solid green;
+                padding: 10px;
+                background-color: rgba(0, 255, 0, 0.2);
+                display:inline-block;
+                margin-right:-4px;
+                min-height:320px;
+                vertical-align:top;
+            }
+            .sidebar {
+                box-sizing:border-box; /* now width incl border + pad */
+                width: 30%;
+                margin: 0;
+                border: 1px solid blue;
+                padding: 10px;
+                background-color: rgba(0, 0, 255, 0.2);
+                display:inline-block;
+                min-height:320px;
+                vertical-align:top;
+            }
+            .bottom-footer {
+                margin:0;
+                padding:10px;
+                border:1px solid yellow;
+                background-color: orange;
+            }
+            .mynav {
+                position:absolute;
+                width:90%;
+            }
+            /* find all ul elements inside parent class="mynav" */
+            .mynav ul {
+                margin:0;
+                padding:0;
+                list-style:none;
+            }
+            /* find parent .mynav then child ul then child li */
+            .mynav>ul>li {
+                display:inline-block;
+                vertical-align:top;
+                background-color:rgba(0, 255, 255, 1);
+            }
+            /* now hide child ul submenus */
+            .mynav>ul>li>ul {
+                display:none;
+                background-color:rgba(0, 255, 255, 1);
+            }
+            /* now a hover rule for the listitem to reveal child ul */
+            .mynav>ul>li:hover>ul {
+                display:block;
+            }
+        </style>
+    </head>
+    <body>
+        <!-- header holds intro info for page/element -->
+        <header class="top-header">
+            <h1>Welcome to HTML5 Semantic Element Info!</h1>
+            <h2>Brought to you by SRJC</h2>
+            
+            <!-- nav holds navigation -->
+            <nav class="mynav">
+                <!-- common convention of menu made from ul -->
+                <ul>
+                    <li>
+                        <a href="#">Home</a>
+                    </li>
+                    <li>
+                        <a href="#">About</a>
+                        <!-- child ul will become drop-down -->
+                        <ul>
+                            <li><a href="#">Link 1</a></li>
+                            <li><a href="#">Link 2</a></li>
+                            <li><a href="#">Link 2</a></li>
+                        </ul>
+                    </li>
+                    <li>
+                        <a href="#">Credits</a>
+                    </li>
+                </ul>
+            </nav>
+        </header>
+        
+        <!-- article element as parent or child of section -->
+        <article class="main-article">
+            <h2>Title of the Article</h2>
+            <!-- section can be child or parent of article -->
+             <p>Intro to the article</p>
+            <section>
+                <h3>Part 1: Introduction</h3>
+                <p>All about the introduction...</p>
+            </section>
+            <section>
+                <h3>Part 2: About Semantic HTML</h3>
+                <p>Often used for layout components</p>
+            </section>
+            <section>
+                <h3>Part 3: Conclusion</h3>
+                <p>Thanks!</p>
+            </section>
+        </article>
+        
+        <!-- a sidebar is often made using aside -->
+        <aside class="sidebar">
+            <h2>About this page</h2>
+            <p>This page is here.</p>
+        </aside>
+        
+        <!-- footer holds tertiary info for page/element -->
+        <footer class="bottom-footer">
+            <!-- try out details and summary -->
+            <details open>
+                <summary>Peek inside here...</summary>
+                <h4>Hey there!</h4>
+                <p>This is a second element in details...</p>
+            </details>
+        </footer>
+    </body>
+</html>
